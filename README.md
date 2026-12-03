@@ -1,4 +1,4 @@
-# GoIT Python Practice
+# Python Practice
 
 Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises, mentor notes and TODOs.
 
@@ -68,3 +68,9 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 2. [Shop receipt](practice/06_regex_and_strings.py#L27): `re.findall`, sum of prices
 3. [Production shift log](practice/06_regex_and_strings.py#L43): parsing, `strptime`, `try/except`
 4. [Password check with regex](practice/06_regex_and_strings.py#L68): `re.search`
+
+## Homework
+
+| #   | Repository / file                                                         |
+| --- | ------------------------------------------------------------------------- |
+| 03  | [goit-pycore-hw-03](https://github.com/bohdan-strilets/goit-pycore-hw-03) |
