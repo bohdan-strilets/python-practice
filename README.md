@@ -1,17 +1,70 @@
 # GoIT Python Practice
 
-Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises, notes and TODOs.
+Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises, mentor notes and TODOs.
 
 ## Practice
 
-| # | Topic | File |
-|---|-------|------|
-| 01 | Syntax, variables, data types, operators | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py) |
-| 02 | Strings and collections | [02_strings_and_collections.py](practice/02_strings_and_collections.py) |
-| 03 | Conditional operators, loops | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py) |
+| #   | Topic                                       | Tasks                                                                   | Status               |
+| --- | ------------------------------------------- | ----------------------------------------------------------------------- | -------------------- |
+| 01  | Syntax, variables, data types, operators    | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py)   | ✅ 3 parts           |
+| 02  | Strings and collections                     | [02_strings_and_collections.py](practice/02_strings_and_collections.py) | ✅ 9 tasks           |
+| 03  | Conditional operators, loops                | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)       | ✅ warm-up + 7 tasks |
+| 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                 | ✅ 6 tasks           |
+| 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)       | ✅ 6 tasks           |
+| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)             | ⏳ 0 / 4             |
 
-## Homework
+## Tasks
 
-| # | Repository |
-|---|------------|
-| 03 | [goit-pycore-hw-03](https://github.com/bohdan-strilets/goit-pycore-hw-03) |
+### 01 — Syntax, variables, data types, operators
+
+1. [Predict the output](practice/01_syntax_types_operators.py#L7): `/ // % **`, bool as a number, float precision
+2. [Find the bug](practice/01_syntax_types_operators.py#L35): `input()` type, missing `f`, `.1f` rounding
+3. [Time converter](practice/01_syntax_types_operators.py#L70): seconds → `1:02:05`
+
+### 02 — Strings and collections
+
+1. [Predict the output](practice/02_strings_and_collections.py#L9): slices, string methods, `is` vs `==`
+2. [Name normalizer](practice/02_strings_and_collections.py#L39): full name and initials
+3. [Palindrome](practice/02_strings_and_collections.py#L69): without `if`
+4. [Team skills](practice/02_strings_and_collections.py#L110): set operations
+5. [Shopping cart](practice/02_strings_and_collections.py#L147): dictionaries, `max` with `key=`
+6. [List mutation](practice/02_strings_and_collections.py#L184): `insert`, `extend`, `append`, `pop`
+7. [Text statistics](practice/02_strings_and_collections.py#L208): word counts, unique words, longest word
+8. [Class journal](practice/02_strings_and_collections.py#L252): nested lists, `copy` vs `deepcopy`
+9. [Cash register change](practice/02_strings_and_collections.py#L305): `//` and `%` without loops
+
+### 03 — Conditional operators, loops
+
+0. [FizzBuzz for one number](practice/03_conditions_and_loops.py#L9): conditions only
+1. [Predict the output](practice/03_conditions_and_loops.py#L36): `range`, `while`, `break` / `continue`
+2. [Find the bug](practice/03_conditions_and_loops.py#L86): off-by-one, infinite loop, removing while iterating
+3. [FizzBuzz up to a limit](practice/03_conditions_and_loops.py#L130): one-line output and stats
+4. [Time converter 2.0](practice/03_conditions_and_loops.py#L170): input validation
+5. [Name normalizer 2.0](practice/03_conditions_and_loops.py#L210): any number of words
+6. [Palindrome 2.0](practice/03_conditions_and_loops.py#L249): ignore punctuation
+7. [Cash register 2.0](practice/03_conditions_and_loops.py#L287): banknote loop, "insufficient funds"
+
+### 04 — Functions, scope (LEGB), recursion
+
+1. [Predict the output](practice/04_functions_scope.py#L7): LEGB, `global`, `nonlocal`, shadowing built-ins
+2. [Find the bug](practice/04_functions_scope.py#L110): `print` vs `return`, mutable default argument
+3. [Prime numbers](practice/04_functions_scope.py#L160): `is_prime`, `primes_up_to`
+4. [Password check](practice/04_functions_scope.py#L201): `any()` with generator expressions
+5. [Word frequency](practice/04_functions_scope.py#L253): `clean_word`, `count_words`, `top_words`
+6. [Recursion](practice/04_functions_scope.py#L308): `sum_digits`, `power`, `flatten`
+
+### 05 — datetime, time, random, math
+
+1. [Predict the output](practice/05_datetime_random_math.py#L14): leap years, `timedelta`, banker's rounding
+2. [Birthday info](practice/05_datetime_random_math.py#L44): age, weekday, days until next birthday
+3. [Reaction test](practice/05_datetime_random_math.py#L159): `perf_counter`, false starts
+4. [Password generator](practice/05_datetime_random_math.py#L229): `secrets`, 10 000-password test
+5. [Guess the number](practice/05_datetime_random_math.py#L297): attempts via `log2`
+6. [Monte Carlo π](practice/05_datetime_random_math.py#L397): accuracy vs number of points
+
+### 06 — Regular expressions, advanced strings ⏳
+
+1. [Remove extra spaces](practice/06_regex_and_strings.py#L12): `re.sub` vs `split` + `join`
+2. [Shop receipt](practice/06_regex_and_strings.py#L27): `re.findall`, sum of prices
+3. [Production shift log](practice/06_regex_and_strings.py#L43): parsing, `strptime`, `try/except`
+4. [Password check with regex](practice/06_regex_and_strings.py#L68): `re.search`
