@@ -4,14 +4,15 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 
 ## Practice
 
-| #   | Topic                                       | Tasks                                                                   | Status               |
-| --- | ------------------------------------------- | ----------------------------------------------------------------------- | -------------------- |
-| 01  | Syntax, variables, data types, operators    | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py)   | ✅ 3 parts           |
-| 02  | Strings and collections                     | [02_strings_and_collections.py](practice/02_strings_and_collections.py) | ✅ 9 tasks           |
-| 03  | Conditional operators, loops                | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)       | ✅ warm-up + 7 tasks |
-| 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                 | ✅ 6 tasks           |
-| 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)       | ✅ 6 tasks           |
-| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)             | ⏳ 0 / 4             |
+| #   | Topic                                       | Tasks                                                                     | Status               |
+| --- | ------------------------------------------- | ------------------------------------------------------------------------- | -------------------- |
+| 01  | Syntax, variables, data types, operators    | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py)     | ✅ 3 parts           |
+| 02  | Strings and collections                     | [02_strings_and_collections.py](practice/02_strings_and_collections.py)   | ✅ 9 tasks           |
+| 03  | Conditional operators, loops                | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)         | ✅ warm-up + 7 tasks |
+| 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                   | ✅ 6 tasks           |
+| 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
+| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ⏳ 0 / 4             |
+| 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ⏳ 5 / 7             |
 
 ## Tasks
 
@@ -68,6 +69,16 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 2. [Shop receipt](practice/06_regex_and_strings.py#L27): `re.findall`, sum of prices
 3. [Production shift log](practice/06_regex_and_strings.py#L43): parsing, `strptime`, `try/except`
 4. [Password check with regex](practice/06_regex_and_strings.py#L68): `re.search`
+
+### 07 — Review: mutability, slices, zip / enumerate ⏳
+
+1. [Predict, then check](practice/07_review_mutability_slices.py#L17): `b = a`, `+`, `sort` vs `sorted`, tuple with a list
+2. [Same object or new?](practice/07_review_mutability_slices.py#L65): `id()`, `+=` vs `= +`, strings
+3. [Find the bugs](practice/07_review_mutability_slices.py#L141): mutating input, returning `None`, discarded `strip()`
+4. [Grid trap](practice/07_review_mutability_slices.py#L197): `[[0] * 3] * 3`, shared mutable values
+5. [Slices only](practice/07_review_mutability_slices.py#L248): mask, strip edges, middle, rotate with `%`
+6. [Shift report](practice/07_review_mutability_slices.py#L314): `enumerate(zip(...))`, `dict(zip(...))`, `min` with `key=`
+7. [Diff positions](practice/07_review_mutability_slices.py#L391): `enumerate(zip(...))`, `zip(*matrix)`
 
 ## Homework
 
