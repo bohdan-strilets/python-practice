@@ -13,6 +13,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
 | 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ⏳ 0 / 4             |
 | 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ⏳ 5 / 7             |
+| 08  | Files, bytes, encodings, pathlib, shutil    | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 
 ## Tasks
 
@@ -79,6 +80,14 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 5. [Slices only](practice/07_review_mutability_slices.py#L248): mask, strip edges, middle, rotate with `%`
 6. [Shift report](practice/07_review_mutability_slices.py#L314): `enumerate(zip(...))`, `dict(zip(...))`, `min` with `key=`
 7. [Diff positions](practice/07_review_mutability_slices.py#L391): `enumerate(zip(...))`, `zip(*matrix)`
+
+### 08 — Files, bytes, encodings, pathlib, shutil
+
+1. [Predict the output](practice/08_files_bytes_pathlib.py#L31): file modes, `\n`, `seek` / `tell`, `bytes`, `with_suffix`, `bytearray`
+2. [Shift log](practice/08_files_bytes_pathlib.py#L84): mode `"a"`, skipping broken lines, EAFP, `__name__`
+3. [Folder organizer](practice/08_files_bytes_pathlib.py#L181): `iterdir`, `shutil.move`, name conflicts, `setdefault`
+4. [Encodings](practice/08_files_bytes_pathlib.py#L298): UTF-8 vs CP1251, `UnicodeDecodeError`, `raise`, `casefold`
+5. [Backup](practice/08_files_bytes_pathlib.py#L400): `make_archive`, `unpack_archive`, timestamped names
 
 ## Homework
 
