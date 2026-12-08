@@ -15,6 +15,12 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ⏳ 5 / 7             |
 | 08  | Files, bytes, encodings, pathlib, shutil    | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 
+## Projects
+
+| Project                                 | Description                                                          | Topics                                                         |
+| --------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------- |
+| [shift_tracker](projects/shift_tracker) | CLI production log: add shifts, tables, statistics, backups (`rich`) | modules, packages, `sys.argv`, venv, `pathlib`, error handling |
+
 ## Tasks
 
 ### 01 — Syntax, variables, data types, operators
