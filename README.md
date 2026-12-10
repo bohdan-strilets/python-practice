@@ -11,7 +11,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 03  | Conditional operators, loops                | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)         | ✅ warm-up + 7 tasks |
 | 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                   | ✅ 6 tasks           |
 | 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
-| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ⏳ 0 / 4             |
+| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ✅ 4 tasks           |
 | 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ⏳ 5 / 7             |
 | 08  | Files, bytes, encodings, pathlib, shutil    | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 
@@ -70,12 +70,12 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 5. [Guess the number](practice/05_datetime_random_math.py#L297): attempts via `log2`
 6. [Monte Carlo π](practice/05_datetime_random_math.py#L397): accuracy vs number of points
 
-### 06 — Regular expressions, advanced strings ⏳
+### 06 — Regular expressions, advanced strings
 
-1. [Remove extra spaces](practice/06_regex_and_strings.py#L12): `re.sub` vs `split` + `join`
-2. [Shop receipt](practice/06_regex_and_strings.py#L27): `re.findall`, sum of prices
-3. [Production shift log](practice/06_regex_and_strings.py#L43): parsing, `strptime`, `try/except`
-4. [Password check with regex](practice/06_regex_and_strings.py#L68): `re.search`
+1. [Remove extra spaces](practice/06_regex_and_strings.py#L31): `re.sub` vs `split` + `join`, `\s`
+2. [Shop receipt](practice/06_regex_and_strings.py#L88): `re.findall`, groups, `\b`, `sum(start=)`
+3. [Production shift log](practice/06_regex_and_strings.py#L133): `split()` vs `split(" ")`, `strptime`, `except ... as e`
+4. [Password check with regex](practice/06_regex_and_strings.py#L201): `re.search`, character classes, rules list
 
 ### 07 — Review: mutability, slices, zip / enumerate ⏳
 
@@ -100,3 +100,4 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | #   | Repository / file                                                         |
 | --- | ------------------------------------------------------------------------- |
 | 03  | [goit-pycore-hw-03](https://github.com/bohdan-strilets/goit-pycore-hw-03) |
+| 04  | [goit-pycore-hw-04](https://github.com/bohdan-strilets/goit-pycore-hw-04) |
