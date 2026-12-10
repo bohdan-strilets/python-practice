@@ -12,7 +12,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                   | ✅ 6 tasks           |
 | 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
 | 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ✅ 4 tasks           |
-| 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ⏳ 5 / 7             |
+| 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ✅ 7 tasks           |
 | 08  | Files, bytes, encodings, pathlib, shutil    | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 
 ## Projects
@@ -77,15 +77,15 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 3. [Production shift log](practice/06_regex_and_strings.py#L133): `split()` vs `split(" ")`, `strptime`, `except ... as e`
 4. [Password check with regex](practice/06_regex_and_strings.py#L201): `re.search`, character classes, rules list
 
-### 07 — Review: mutability, slices, zip / enumerate ⏳
+### 07 — Review: mutability, slices, zip / enumerate
 
 1. [Predict, then check](practice/07_review_mutability_slices.py#L17): `b = a`, `+`, `sort` vs `sorted`, tuple with a list
 2. [Same object or new?](practice/07_review_mutability_slices.py#L65): `id()`, `+=` vs `= +`, strings
 3. [Find the bugs](practice/07_review_mutability_slices.py#L141): mutating input, returning `None`, discarded `strip()`
 4. [Grid trap](practice/07_review_mutability_slices.py#L197): `[[0] * 3] * 3`, shared mutable values
 5. [Slices only](practice/07_review_mutability_slices.py#L248): mask, strip edges, middle, rotate with `%`
-6. [Shift report](practice/07_review_mutability_slices.py#L314): `enumerate(zip(...))`, `dict(zip(...))`, `min` with `key=`
-7. [Diff positions](practice/07_review_mutability_slices.py#L391): `enumerate(zip(...))`, `zip(*matrix)`
+6. [Shift report](practice/07_review_mutability_slices.py#L314): `enumerate(zip(...))`, `dict(zip(...))`, `min` with `key=`, length check via `set`, `try/except/else`
+7. [Diff positions](practice/07_review_mutability_slices.py#L430): `enumerate(zip(...))`, any iterable, `raise` on length mismatch
 
 ### 08 — Files, bytes, encodings, pathlib, shutil
 

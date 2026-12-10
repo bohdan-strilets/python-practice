@@ -321,17 +321,33 @@ produced = [1350, 1420, 980, 1100]
 rejected = [27, 14, 49, 11]
 
 
-def get_operator_stats(operators_name, produced_count, rejected_count):
+def get_operator_stats(operator_names, produced_list, rejected_list):
+
+    operator_names_len = len(operator_names)
+    produced_list_len = len(produced_list)
+    rejected_list_len = len(rejected_list)
+    lengths = {operator_names_len, produced_list_len, rejected_list_len}
+    if len(lengths) > 1:
+        raise ValueError(
+            f"Різна довжина списків: operators={operator_names_len}, produced={produced_list_len}, rejected={rejected_list_len}"
+        )
+
     operator_stats = []
-    stats = enumerate(zip(operators_name, produced_count, rejected_count), 1)
+    stats = enumerate(zip(operator_names, produced_list, rejected_list), 1)
     for i, (name, made, bad) in stats:
+        try:
+            defect_rate = bad / made
+        except ZeroDivisionError as e:
+            print(f"Проблема: {e} з: {name} {made} {bad}")
+            continue
+
         operator_stats.append(
             {
                 "index": i,
                 "name": name,
                 "produced": made,
                 "rejected": bad,
-                "defect_rate": bad / made,
+                "defect_rate": defect_rate,
             }
         )
     return operator_stats
@@ -347,24 +363,37 @@ def show_operator_stats(stats):
 
 
 def get_best_operator(stats):
+    if not stats:
+        return None
+
     best = min(stats, key=lambda x: x["defect_rate"])
     return best["name"]
 
 
-def get_operator_produced(operators_name, produced_count):
-    return dict(zip(operators_name, produced_count))
+def get_operator_produced(operator_names, produced_list):
+    return dict(zip(operator_names, produced_list))
 
 
-operator_list = get_operator_stats(operators, produced, rejected)
-show_operator_stats(operator_list)
+try:
+    operator_list = get_operator_stats(operators, produced, rejected)
+except ValueError as e:
+    print(e)
+else:
+    show_operator_stats(operator_list)
+    print(get_best_operator(operator_list))
+    print(get_operator_produced(operators, produced))
 # 1. Іван         1350 шт. брак 2.0%
 # 2. Олена        1420 шт. брак 1.0%
 # 3. Марта         980 шт. брак 5.0%
 # 4. Петро        1100 шт. брак 1.0%
-
-print(get_best_operator(operator_list))  # Олена
-print(get_operator_produced(operators, produced))
+# Олена
 # {'Іван': 1350, 'Олена': 1420, 'Марта': 980, 'Петро': 1100}
+
+# Інші перевірені дані:
+# - rejected з 5 елементів -> Різна довжина списків: operators=4, produced=4,
+#   rejected=5
+# - [], [], [] -> порожній звіт, None, {}
+# - produced = [1350, 0] -> Олена пропущена з повідомленням про ділення на 0
 
 # Що виправляли по ходу:
 # - один словник до циклу -> перезаписувався, лишався тільки Петро;
@@ -375,20 +404,30 @@ print(get_operator_produced(operators, produced))
 #   d["Олена"] замість перебору циклом
 # - enumerate(zip(...), 1) з розпакуванням i, (name, made, bad) — знайдено
 #   самостійно
+# - zip мовчки обрізає до найкоротшого списку -> перевірка довжин і raise
+# - a != b != c — це (a != b) and (b != c): при 4, 4, 5 умова False, і
+#   перевірка нічого не ловила -> множина довжин: len({...}) > 1
+# - set(список, список, список) -> set приймає ОДИН ітерабельний; списки
+#   у множину не кладуться (незмінні елементи); класти треба довжини
+# - except без else -> operator_list не створювався, далі NameError;
+#   показ результатів перенесено в else
+# - один except ловив і різні довжини, і min() від порожнього списку ->
+#   порожня зміна не помилка: if not stats: return None
+# - ZeroDivisionError ловився в get_best_operator, а виникає в
+#   get_operator_stats (там, де стоїть /); у try — тільки ділення, append
+#   після нього, пропуск — з повідомленням
+# - назви: operators_name -> operator_names, produced_count -> produced_list,
+#   length -> lengths
 #
-# г) Якщо додати 1200 у produced — zip мовчки обрізає до найкоротшого списку,
-#    помилки немає, дані губляться непомітно
-#
-# TODO:
-# - г) перевірка довжин трьох списків на початку get_operator_stats
-#      (print + порожній список або raise ValueError), у повідомленні —
-#      самі довжини: operators=4, produced=5, rejected=4
-# - назви параметрів: список — множина, елемент — однина
-#   (operators_name -> names, produced_count -> produced ...)
+# Відповіді:
+# - raise, а не print + []: той, хто викликає, не відрізнить «операторів
+#   немає» від «дані зламані»; raise змушує обробити помилку.
+# - if made == 0 читається простіше за try/except ZeroDivisionError:
+#   EAFP виграє там, де стан може змінитися між перевіркою і дією (файли).
 
 
 # =============================================================================
-# ЗАДАЧА 7 ⭐. Де відрізняються? — ЩЕ НЕ РОЗВ'ЯЗАНА
+# ЗАДАЧА 7 ⭐. Де відрізняються?
 # -----------------------------------------------------------------------------
 # Теми: enumerate + zip разом, розпакування в циклі
 # diff_positions(a, b) -> список індексів, де елементи двох рядків/списків
@@ -396,11 +435,38 @@ print(get_operator_produced(operators, produced))
 #
 #   diff_positions("python", "pithon") -> [1]
 #   diff_positions([1, 2, 3], [1, 5, 4]) -> [1, 2]
-#
-# Підказка: заголовок циклу — як у задачі 6: for i, (x, y) in enumerate(zip(a, b))
-#
-# ⭐⭐ Бонус: zip(*matrix) — що це зробить з [[1, 2, 3], [4, 5, 6]]?
-#    Передбач, перевір, поясни (згадай *args і розпакування).
 # =============================================================================
 
-# TODO: розв'язати
+
+def diff_positions(a, b):
+    if len(a) != len(b):
+        raise ValueError("Довжини переданих списків різні")
+
+    indices = []
+
+    for i, (x, y) in enumerate(zip(a, b)):
+        if x != y:
+            indices.append(i)
+
+    return indices
+
+
+try:
+    print(diff_positions("python", "pithon"))  # [1]
+    print(diff_positions([1, 2, 3], [1, 5, 4]))  # [1, 2]
+    print(diff_positions("abc", "abc"))  # []
+    print(diff_positions("", ""))  # []
+    print(diff_positions("cat", "cats"))  # Довжини переданих списків різні
+except ValueError as e:
+    print(e)
+
+# Що виправляли по ходу:
+# - {(len(a), len(b))} — множина з ОДНОГО кортежу, len завжди 1 -> перевірка
+#   ніколи не спрацьовувала; для двох довжин досить len(a) != len(b)
+#   (множина виграє, коли списків три і більше, як у задачі 6)
+#
+# Відповіді:
+# - zip приймає будь-який ітерабельний об'єкт: рядок, список, кортеж,
+#   range — тому функція однаково працює з рядками і списками.
+# - Різні довжини -> raise: дані не віддаються наполовину (як у задачі 6).
+#   Ціна: відмінності в спільній частині теж не повертаються.
