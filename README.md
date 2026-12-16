@@ -4,16 +4,17 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 
 ## Practice
 
-| #   | Topic                                       | Tasks                                                                     | Status               |
-| --- | ------------------------------------------- | ------------------------------------------------------------------------- | -------------------- |
-| 01  | Syntax, variables, data types, operators    | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py)     | ✅ 3 parts           |
-| 02  | Strings and collections                     | [02_strings_and_collections.py](practice/02_strings_and_collections.py)   | ✅ 9 tasks           |
-| 03  | Conditional operators, loops                | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)         | ✅ warm-up + 7 tasks |
-| 04  | Functions, variable scope (LEGB), recursion | [04_functions_scope.py](practice/04_functions_scope.py)                   | ✅ 6 tasks           |
-| 05  | datetime, time, random, math                | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
-| 06  | Regular expressions, advanced strings       | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ✅ 4 tasks           |
-| 07  | Review: mutability, slices, zip / enumerate | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ✅ 7 tasks           |
-| 08  | Files, bytes, encodings, pathlib, shutil    | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
+| #   | Topic                                                    | Tasks                                                                     | Status               |
+| --- | -------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------- |
+| 01  | Syntax, variables, data types, operators                 | [01_syntax_types_operators.py](practice/01_syntax_types_operators.py)     | ✅ 3 parts           |
+| 02  | Strings and collections                                  | [02_strings_and_collections.py](practice/02_strings_and_collections.py)   | ✅ 9 tasks           |
+| 03  | Conditional operators, loops                             | [03_conditions_and_loops.py](practice/03_conditions_and_loops.py)         | ✅ warm-up + 7 tasks |
+| 04  | Functions, variable scope (LEGB), recursion              | [04_functions_scope.py](practice/04_functions_scope.py)                   | ✅ 6 tasks           |
+| 05  | datetime, time, random, math                             | [05_datetime_random_math.py](practice/05_datetime_random_math.py)         | ✅ 6 tasks           |
+| 06  | Regular expressions, advanced strings                    | [06_regex_and_strings.py](practice/06_regex_and_strings.py)               | ✅ 4 tasks           |
+| 07  | Review: mutability, slices, zip / enumerate              | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ✅ 7 tasks           |
+| 08  | Files, bytes, encodings, pathlib, shutil                 | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
+| 09  | collections, decimal, generators, functional programming | [09_collections_functional.py](practice/09_collections_functional.py)     | ✅ 8 tasks           |
 
 ## Projects
 
@@ -95,6 +96,17 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 3. [Folder organizer](practice/08_files_bytes_pathlib.py#L181): `iterdir`, `shutil.move`, name conflicts, `setdefault`
 4. [Encodings](practice/08_files_bytes_pathlib.py#L298): UTF-8 vs CP1251, `UnicodeDecodeError`, `raise`, `casefold`
 5. [Backup](practice/08_files_bytes_pathlib.py#L400): `make_archive`, `unpack_archive`, timestamped names
+
+### 09 — collections, decimal, generators, functional programming
+
+1. [Coffee shop orders](practice/09_collections_functional.py#L52): `namedtuple`, `Counter` with summed quantities, `most_common`
+2. [Grouping](practice/09_collections_functional.py#L97): `defaultdict(list / int / set)`, returning a plain `dict`
+3. [Checkout queue](practice/09_collections_functional.py#L147): `deque`, `appendleft` / `popleft`, undo, `maxlen`
+4. [Receipt](practice/09_collections_functional.py#L212): `Decimal` from strings, `quantize`, `ROUND_HALF_UP`, no float inside
+5. [Reading orders](practice/09_collections_functional.py#L271): generators, `Iterator` vs `Iterable`, batches, exhausted generator
+6. [Counter and markups](practice/09_collections_functional.py#L349): closures, `nonlocal`, currying, dict of functions
+7. [Logger and cache](practice/09_collections_functional.py#L417): decorators, `*args` / `**kwargs`, `@wraps`, decorator order
+8. [Comprehensions](practice/09_collections_functional.py#L495): list / set / dict comprehensions, `map`, `filter`, `any`, `all`
 
 ## Homework
 
