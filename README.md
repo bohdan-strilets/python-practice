@@ -15,6 +15,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 07  | Review: mutability, slices, zip / enumerate              | [07_review_mutability_slices.py](practice/07_review_mutability_slices.py) | ✅ 7 tasks           |
 | 08  | Files, bytes, encodings, pathlib, shutil                 | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 | 09  | collections, decimal, generators, functional programming | [09_collections_functional.py](practice/09_collections_functional.py)     | ✅ 8 tasks           |
+| 10  | OOP: classes, dataclasses, Enum, inheritance, Protocol   | [10_oop_library.py](practice/10_oop_library.py)                           | ✅ 5 tasks           |
 
 ## Projects
 
@@ -107,6 +108,16 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 6. [Counter and markups](practice/09_collections_functional.py#L349): closures, `nonlocal`, currying, dict of functions
 7. [Logger and cache](practice/09_collections_functional.py#L417): decorators, `*args` / `**kwargs`, `@wraps`, decorator order
 8. [Comprehensions](practice/09_collections_functional.py#L495): list / set / dict comprehensions, `map`, `filter`, `any`, `all`
+
+### 10 — OOP: classes, dataclasses, Enum, inheritance, Protocol
+
+One mini-project — a library — where each task extends the previous one.
+
+1. [Book and its status](practice/10_oop_library.py#L42): `Enum` + `auto()`, `@dataclass`, generated `__repr__`, default field order
+2. [Library and custom exceptions](practice/10_oop_library.py#L97): exception hierarchy, `super().__init__`, protected `_books`, aggregation, `next(..., None)`
+3. [Book collection](practice/10_oop_library.py#L210): `UserList`, methods returning their own class, method chaining, returning a copy
+4. [Exporters](practice/10_oop_library.py#L261): polymorphism, duck typing, `typing.Protocol`, class vs instance, mypy
+5. [E-books and audiobooks](practice/10_oop_library.py#L329): dataclass inheritance, `kw_only`, `super()`, multiple inheritance, MRO
 
 ## Homework
 
