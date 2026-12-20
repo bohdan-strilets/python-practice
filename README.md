@@ -125,3 +125,5 @@ One mini-project — a library — where each task extends the previous one.
 | --- | ------------------------------------------------------------------------- |
 | 03  | [goit-pycore-hw-03](https://github.com/bohdan-strilets/goit-pycore-hw-03) |
 | 04  | [goit-pycore-hw-04](https://github.com/bohdan-strilets/goit-pycore-hw-04) |
+| 05  | [goit-pycore-hw-05](https://github.com/bohdan-strilets/goit-pycore-hw-05) |
+| 06  | [goit-pycore-hw-06](https://github.com/bohdan-strilets/goit-pycore-hw-06) |
