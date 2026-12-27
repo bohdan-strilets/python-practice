@@ -19,10 +19,11 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 
 ## Projects
 
-| Project                                 | Description                                                            | Topics                                                                            |
-| --------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [shift_tracker](projects/shift_tracker) | CLI production log: add shifts, tables, statistics, backups (`rich`)   | modules, packages, `sys.argv`, venv, `pathlib`, error handling                    |
-| [vocab_trainer](projects/vocab_trainer) | CLI English vocabulary trainer with spaced repetition (Leitner system) | regex, sets, `datetime`, `zipfile`, `__all__`, functions as arguments, `sys.argv` |
+| Project                                   | Description                                                                                | Topics                                                                                                            |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| [shift_tracker](projects/shift_tracker)   | CLI production log: add shifts, tables, statistics, backups (`rich`)                       | modules, packages, `sys.argv`, venv, `pathlib`, error handling                                                    |
+| [vocab_trainer](projects/vocab_trainer)   | CLI English vocabulary trainer with spaced repetition (Leitner system)                     | regex, sets, `datetime`, `zipfile`, `__all__`, functions as arguments, `sys.argv`                                 |
+| [budget_tracker](projects/budget_tracker) | CLI budget: transactions, reports, limits, bank statement import, export (`typer`, `rich`) | `dataclass`, `Enum`, `UserList`, `UserDict`, `Protocol`, `Decimal`, decorators, regex, `pytest`, `pyproject.toml` |
 
 ## Tasks
 
