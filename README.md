@@ -16,6 +16,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 08  | Files, bytes, encodings, pathlib, shutil                 | [08_files_bytes_pathlib.py](practice/08_files_bytes_pathlib.py)           | ✅ 5 tasks           |
 | 09  | collections, decimal, generators, functional programming | [09_collections_functional.py](practice/09_collections_functional.py)     | ✅ 8 tasks           |
 | 10  | OOP: classes, dataclasses, Enum, inheritance, Protocol   | [10_oop_library.py](practice/10_oop_library.py)                           | ✅ 5 tasks           |
+| 11  | Magic methods, iterators, generators, context managers   | [11_magic_methods.py](practice/11_magic_methods.py)                       | ✅ 7 tasks           |
 
 ## Projects
 
@@ -119,6 +120,18 @@ One mini-project — a library — where each task extends the previous one.
 3. [Book collection](practice/10_oop_library.py#L210): `UserList`, methods returning their own class, method chaining, returning a copy
 4. [Exporters](practice/10_oop_library.py#L261): polymorphism, duck typing, `typing.Protocol`, class vs instance, mypy
 5. [E-books and audiobooks](practice/10_oop_library.py#L329): dataclass inheritance, `kw_only`, `super()`, multiple inheritance, MRO
+
+### 11 — Magic methods, iterators, generators, context managers
+
+One mini-project — a playlist — where each task builds on the previous ones.
+
+1. [Track duration](practice/11_magic_methods.py#L40): `@property`, validating setter, `__str__` vs `__repr__`
+2. [Parsing, comparing, adding](practice/11_magic_methods.py#L145): `@classmethod`, `@staticmethod`, `@total_ordering`, `NotImplemented`, `__radd__` for `sum()`
+3. [Playlist container](practice/11_magic_methods.py#L236): `__len__`, `__getitem__`, `__setitem__`, `__contains__`
+4. [Iterator and generator](practice/11_magic_methods.py#L367): `__iter__`, `__next__`, `StopIteration`, `yield from`, iterable vs iterator
+5. [Functors](practice/11_magic_methods.py#L474): `__call__`, state between calls, class-based decorator, `update_wrapper`
+6. [Generator with `send()`](practice/11_magic_methods.py#L554): running average, `close()`, `try/finally`
+7. [Context managers](practice/11_magic_methods.py#L641): `__enter__` / `__exit__`, `@contextmanager`, rollback on error, copy vs reference
 
 ## Homework
 
