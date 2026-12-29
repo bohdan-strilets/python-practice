@@ -141,3 +141,4 @@ One mini-project — a playlist — where each task builds on the previous ones.
 | 04  | [goit-pycore-hw-04](https://github.com/bohdan-strilets/goit-pycore-hw-04) |
 | 05  | [goit-pycore-hw-05](https://github.com/bohdan-strilets/goit-pycore-hw-05) |
 | 06  | [goit-pycore-hw-06](https://github.com/bohdan-strilets/goit-pycore-hw-06) |
+| 07  | [goit-pycore-hw-07](https://github.com/bohdan-strilets/goit-pycore-hw-07) |
