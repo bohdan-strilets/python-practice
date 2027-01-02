@@ -17,6 +17,7 @@ Practice tasks from the GoIT Python DSML + AI Engineer course: solved exercises,
 | 09  | collections, decimal, generators, functional programming | [09_collections_functional.py](practice/09_collections_functional.py)     | ✅ 8 tasks           |
 | 10  | OOP: classes, dataclasses, Enum, inheritance, Protocol   | [10_oop_library.py](practice/10_oop_library.py)                           | ✅ 5 tasks           |
 | 11  | Magic methods, iterators, generators, context managers   | [11_magic_methods.py](practice/11_magic_methods.py)                       | ✅ 7 tasks           |
+| 12  | Serialization: JSON, CSV, pickle; copy and deepcopy      | [12_serialization_copy.py](practice/12_serialization_copy.py)             | ✅ 4 tasks           |
 
 ## Projects
 
@@ -133,6 +134,15 @@ One mini-project — a playlist — where each task builds on the previous ones.
 5. [Functors](practice/11_magic_methods.py#L474): `__call__`, state between calls, class-based decorator, `update_wrapper`
 6. [Generator with `send()`](practice/11_magic_methods.py#L554): running average, `close()`, `try/finally`
 7. [Context managers](practice/11_magic_methods.py#L641): `__enter__` / `__exit__`, `@contextmanager`, rollback on error, copy vs reference
+
+### 12 — Serialization: JSON, CSV, pickle; copying objects
+
+One example — a car service journal — saved in different formats.
+
+1. [Journal in JSON](practice/12_serialization_copy.py#L69): `json.dump` / `json.load`, `ensure_ascii`, `date` and `Decimal` as strings, custom exception
+2. [Journal in CSV](practice/12_serialization_copy.py#L168): `DictWriter` / `DictReader`, `newline=""`, quoting, `InvalidOperation`, line numbers in errors
+3. [Journal in pickle](practice/12_serialization_copy.py#L270): `__getstate__` / `__setstate__`, an open file inside an object, binary mode
+4. [Copying a car](practice/12_serialization_copy.py#L368): `__copy__`, `__deepcopy__`, `memo`, sharing heavy data
 
 ## Homework
 
